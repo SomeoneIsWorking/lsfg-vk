@@ -12,7 +12,7 @@
 > Please keep in mind that it is not officially supported and support questions should be directed to the plugin's repository & discord.
 
 1. Before proceeding, please make sure you have [Lossless Scaling](https://store.steampowered.com/app/993090/Lossless_Scaling/) downloaded on Steam.
-2. Head to the [GitHub Releases](https://github.com/PancakeTAS/lsfg-vk/releases) and download the file named "lsfg-vk-2.0.0-x86_64.tar.xz".
+2. Head to the [GitHub Releases](https://github.com/PancakeTAS/lsfg-vk/releases) and download the file named "[quote removed]".
 3. Open a terminal in the folder where you downloaded the file and run the following:
 ```bash
 tar -xvf lsfg-vk-2.0.0-linux.tar.xz -C ~/.local
@@ -61,6 +61,16 @@ You can run a frame generation benchmark using `lsfg-vk-cli`:
 ```
 
 By default, the benchmark will run for 10 seconds. Add `-h` to see all available benchmarking options.
+
+## Library Integration
+
+For applications that want to integrate LSFG-VK directly (instead of using the
+Vulkan implicit layer), a reusable `lsfg-vk-integration` library is provided.
+It handles all Vulkan resource management, synchronization, and presentation
+in a background thread.
+
+See [`lsfg-vk-integration/README.md`](lsfg-vk-integration/README.md) for a
+quick-start guide and API reference.
 
 ## Support and Troubleshooting
 If you encounter any issues or have questions regarding lsfg-vk, read through the [Troubleshooting](docs/Troubleshooting.md) documentation page or join the [Discord server](https://discord.gg/losslessscaling) for assistance.
