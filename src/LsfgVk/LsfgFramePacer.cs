@@ -1,8 +1,9 @@
 namespace LsfgVk;
 
+/// <summary>The pacing decision for one presented base frame.</summary>
 public readonly record struct LsfgFramePlan(int Generations, bool Warm);
 
-/// <summary>Adaptive one-frame-capacity pacing shared by Vulkan integrations.</summary>
+/// <summary>Adaptive pacing shared by Vulkan integrations.</summary>
 public sealed class LsfgFramePacer
 {
     private const double IntervalSmoothing = 0.25;
@@ -36,11 +37,13 @@ public sealed class LsfgFramePacer
     private int _limit;
     private int _probeFailures;
 
+    /// <summary>Creates a pacer whose clock is supplied by the consuming renderer.</summary>
     public LsfgFramePacer(Func<TimeSpan> clock)
     {
         _clock = clock ?? throw new ArgumentNullException(nameof(clock));
     }
 
+    /// <summary>Plans generated outputs using measured base-frame cadence.</summary>
     public LsfgFramePlan Plan(int capacity, int configuredMaximum, double targetRate)
     {
         int ceiling = Math.Min(Math.Max(0, capacity), Math.Max(0, configuredMaximum));
@@ -141,6 +144,7 @@ public sealed class LsfgFramePacer
         return new(generations, true);
     }
 
+    /// <summary>Clears cadence, probe, and output-credit state.</summary>
     public void Reset()
     {
         _lastFrame = null;

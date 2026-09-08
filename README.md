@@ -12,7 +12,7 @@
 > Please keep in mind that it is not officially supported and support questions should be directed to the plugin's repository & discord.
 
 1. Before proceeding, please make sure you have [Lossless Scaling](https://store.steampowered.com/app/993090/Lossless_Scaling/) downloaded on Steam.
-2. Head to the [GitHub Releases](https://github.com/PancakeTAS/lsfg-vk/releases) and download the file named "[quote removed]".
+2. Head to the [GitHub Releases](https://github.com/PancakeTAS/lsfg-vk/releases) and download the file named "lsfg-vk-2.0.0-x86_64.tar.xz".
 3. Open a terminal in the folder where you downloaded the file and run the following:
 ```bash
 tar -xvf lsfg-vk-2.0.0-linux.tar.xz -C ~/.local
@@ -76,3 +76,23 @@ ownership remain with the consuming application.
 ```text
 dotnet test tests/LsfgVk.Tests/LsfgVk.Tests.csproj
 ```
+
+The library targets .NET 8 and .NET 10 and can be consumed without linking the
+native Vulkan layer. For a source checkout, add a project reference:
+
+```xml
+<ProjectReference Include="../lsfg-vk/src/LsfgVk/LsfgVk.csproj" />
+```
+
+Versioned packages are published to GitHub Packages from `dotnet-v*` tags. Add
+the GitHub Packages feed and install `SomeoneIsWorking.LsfgVk` in another .NET
+Vulkan project:
+
+```bash
+dotnet add package SomeoneIsWorking.LsfgVk --source https://nuget.pkg.github.com/SomeoneIsWorking/index.json
+```
+
+The package deliberately stops at shader IDs, descriptor layouts, module-set
+validation, and pacing. Each consumer remains responsible for Vulkan handles,
+descriptor allocation, image ownership, and loading its licensed LSFG shader
+resources.

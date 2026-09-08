@@ -1,11 +1,14 @@
 namespace LsfgVk;
 
+/// <summary>Canonical descriptor layouts for the LSFG shader modules.</summary>
 public static class LsfgShaderLayout
 {
     private static readonly IReadOnlyDictionary<uint, IReadOnlyList<LsfgDescriptorKind>> Layouts = CreateLayouts();
 
+    /// <summary>Returns the complete set of known module IDs.</summary>
     public static IReadOnlyCollection<uint> ShaderIds => Layouts.Keys.ToArray();
 
+    /// <summary>Looks up the descriptor sequence required by one module.</summary>
     public static bool TryGet(uint shaderId, out IReadOnlyList<LsfgDescriptorKind> layout) =>
         Layouts.TryGetValue(shaderId, out layout!);
 
