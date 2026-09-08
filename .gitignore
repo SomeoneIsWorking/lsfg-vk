@@ -9,3 +9,7 @@
 /.clangd
 /.cache
 /.ccls
+
+# .NET build outputs
+**/bin/
+**/obj/
