@@ -1,0 +1,12 @@
+/home/bhamil/repo/shared/lsfg-vk/src/LsfgVk/bin/Debug/net10.0/LsfgVk.deps.json
+/home/bhamil/repo/shared/lsfg-vk/src/LsfgVk/bin/Debug/net10.0/LsfgVk.dll
+/home/bhamil/repo/shared/lsfg-vk/src/LsfgVk/bin/Debug/net10.0/LsfgVk.pdb
+/home/bhamil/repo/shared/lsfg-vk/src/LsfgVk/obj/Debug/net10.0/LsfgVk.GeneratedMSBuildEditorConfig.editorconfig
+/home/bhamil/repo/shared/lsfg-vk/src/LsfgVk/obj/Debug/net10.0/LsfgVk.AssemblyInfoInputs.cache
+/home/bhamil/repo/shared/lsfg-vk/src/LsfgVk/obj/Debug/net10.0/LsfgVk.AssemblyInfo.cs
+/home/bhamil/repo/shared/lsfg-vk/src/LsfgVk/obj/Debug/net10.0/LsfgVk.csproj.CoreCompileInputs.cache
+/home/bhamil/repo/shared/lsfg-vk/src/LsfgVk/obj/Debug/net10.0/LsfgVk.sourcelink.json
+/home/bhamil/repo/shared/lsfg-vk/src/LsfgVk/obj/Debug/net10.0/LsfgVk.dll
+/home/bhamil/repo/shared/lsfg-vk/src/LsfgVk/obj/Debug/net10.0/refint/LsfgVk.dll
+/home/bhamil/repo/shared/lsfg-vk/src/LsfgVk/obj/Debug/net10.0/LsfgVk.pdb
+/home/bhamil/repo/shared/lsfg-vk/src/LsfgVk/obj/Debug/net10.0/ref/LsfgVk.dll

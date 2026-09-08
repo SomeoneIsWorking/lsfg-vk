@@ -64,3 +64,15 @@ By default, the benchmark will run for 10 seconds. Add `-h` to see all available
 
 ## Support and Troubleshooting
 If you encounter any issues or have questions regarding lsfg-vk, read through the [Troubleshooting](docs/Troubleshooting.md) documentation page or join the [Discord server](https://discord.gg/losslessscaling) for assistance.
+
+## .NET integration
+
+The `src/LsfgVk` project contains the renderer-independent C# policy and
+descriptor contract used by Vulkan applications that implement LSFG in their
+own backend. It provides the canonical 25-module layout, module-set validation,
+and adaptive pacing; user-supplied shader resources and Silk.NET/Vulkan image
+ownership remain with the consuming application.
+
+```text
+dotnet test tests/LsfgVk.Tests/LsfgVk.Tests.csproj
+```
