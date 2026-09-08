@@ -12,7 +12,7 @@
 > Please keep in mind that it is not officially supported and support questions should be directed to the plugin's repository & discord.
 
 1. Before proceeding, please make sure you have [Lossless Scaling](https://store.steampowered.com/app/993090/Lossless_Scaling/) downloaded on Steam.
-2. Head to the [GitHub Releases](https://github.com/PancakeTAS/lsfg-vk/releases) and download the file named "lsfg-vk-2.0.0-x86_64.tar.xz".
+2. Head to the [GitHub Releases](https://github.com/PancakeTAS/lsfg-vk/releases) and download the file named "[quote removed]".
 3. Open a terminal in the folder where you downloaded the file and run the following:
 ```bash
 tar -xvf lsfg-vk-2.0.0-linux.tar.xz -C ~/.local
@@ -64,3 +64,15 @@ By default, the benchmark will run for 10 seconds. Add `-h` to see all available
 
 ## Support and Troubleshooting
 If you encounter any issues or have questions regarding lsfg-vk, read through the [Troubleshooting](docs/Troubleshooting.md) documentation page or join the [Discord server](https://discord.gg/losslessscaling) for assistance.
+
+## .NET integration
+
+The `src/LsfgVk` project contains the renderer-independent C# policy and
+descriptor contract used by Vulkan applications that implement LSFG in their
+own backend. It provides the canonical 25-module layout, module-set validation,
+and adaptive pacing; user-supplied shader resources and Silk.NET/Vulkan image
+ownership remain with the consuming application.
+
+```text
+dotnet test tests/LsfgVk.Tests/LsfgVk.Tests.csproj
+```
