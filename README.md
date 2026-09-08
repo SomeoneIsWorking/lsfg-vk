@@ -76,3 +76,23 @@ ownership remain with the consuming application.
 ```text
 dotnet test tests/LsfgVk.Tests/LsfgVk.Tests.csproj
 ```
+
+The library targets .NET 8 and .NET 10 and can be consumed without linking the
+native Vulkan layer. For a source checkout, add a project reference:
+
+```xml
+<ProjectReference Include="../lsfg-vk/src/LsfgVk/LsfgVk.csproj" />
+```
+
+Versioned packages are published to GitHub Packages from `dotnet-v*` tags. Add
+the GitHub Packages feed and install `SomeoneIsWorking.LsfgVk` in another .NET
+Vulkan project:
+
+```bash
+dotnet add package SomeoneIsWorking.LsfgVk --source https://nuget.pkg.github.com/SomeoneIsWorking/index.json
+```
+
+The package deliberately stops at shader IDs, descriptor layouts, module-set
+validation, and pacing. Each consumer remains responsible for Vulkan handles,
+descriptor allocation, image ownership, and loading its licensed LSFG shader
+resources.

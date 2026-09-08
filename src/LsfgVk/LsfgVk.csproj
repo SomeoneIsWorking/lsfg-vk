@@ -5,5 +5,21 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <LangVersion>latest</LangVersion>
     <RootNamespace>LsfgVk</RootNamespace>
+    <PackageId>SomeoneIsWorking.LsfgVk</PackageId>
+    <VersionPrefix>0.1.0</VersionPrefix>
+    <Authors>SomeoneIsWorking</Authors>
+    <Description>Renderer-independent LSFG-VK shader contracts and adaptive frame pacing for .NET Vulkan applications.</Description>
+    <PackageTags>vulkan;lsfg;frame-generation;silk.net</PackageTags>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageProjectUrl>https://github.com/SomeoneIsWorking/lsfg-vk</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/SomeoneIsWorking/lsfg-vk</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
   </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="../../README.md" Pack="true" PackagePath="README.md" />
+    <None Include="../../LICENSE.md" Pack="true" PackagePath="LICENSE.md" />
+  </ItemGroup>
 </Project>
