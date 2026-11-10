@@ -2,18 +2,9 @@ name: .NET library
 
 on:
   push:
-    branches: ["develop"]
     tags:
       - "dotnet-v*"
-    paths:
-      - "src/LsfgVk/**"
-      - "tests/LsfgVk.Tests/**"
-      - ".github/workflows/dotnet-package.yml"
-  pull_request:
-    paths:
-      - "src/LsfgVk/**"
-      - "tests/LsfgVk.Tests/**"
-      - ".github/workflows/dotnet-package.yml"
+  workflow_dispatch:
 
 permissions:
   contents: read
